@@ -1,0 +1,415 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - FlowWebOps</title>
+    <meta name="description" content="Explore our premium portfolio of modern business websites, landing pages, web applications, and CRM automations designed by FlowWebOps.">
+    
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <i class="fas fa-rocket me-2 text-cyan"></i> Streamlining Your Business For Effortless Growth
+            </div>
+            <div class="d-flex align-items-center gap-3">
+                <a href="contact.html"><i class="fas fa-envelope me-1"></i> Contact Us</a>
+                <a href="https://wa.me/916005130089" target="_blank" class="text-success"><i class="fab fa-whatsapp me-1"></i> WhatsApp</a>
+                <a href="https://www.instagram.com/flowweb.ops?igsh=MXFnZ3NjeGs2ZjI1Nw==" target="_blank" class="ms-2"><i class="fab fa-instagram"></i></a>
+                <a href="https://github.com/flowwebops" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="main-header">
+        <nav class="navbar navbar-expand-lg navbar-light py-3">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="assets/images/logo.png" alt="FlowWebOps Logo" style="height: 70px; max-width: 250px; object-fit: contain;">
+                </a>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="case-studies.html">Case Studies</a></li>
+                        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-3">
+                        <button id="themeToggle" class="btn-theme-toggle" aria-label="Toggle Theme">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                        <a href="contact.html" class="btn-premium">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- INNER PAGE HERO -->
+    <section class="section-padding bg-dark text-white text-center position-relative">
+        <div class="hero-glow"></div>
+        <div class="container py-4">
+            <h1 class="display-4 fw-bold mb-3" data-aos="fade-down">Our Portfolio</h1>
+            <nav aria-label="breadcrumb" class="d-inline-block">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-white opacity-75">Home</a></li>
+                    <li class="breadcrumb-item active text-primary" aria-current="page">Portfolio</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO GALLERY -->
+    <section class="section-padding">
+        <div class="container">
+            <!-- Filter Controls -->
+            <div class="filter-btn-group mb-5" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="business">Business Websites</button>
+                <button class="filter-btn" data-filter="portfolio">Portfolio Websites</button>
+                <button class="filter-btn" data-filter="landing">Landing Pages</button>
+                <button class="filter-btn" data-filter="webapp">Web Applications</button>
+                <button class="filter-btn" data-filter="automation">Automation Projects</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="row g-4 portfolio-grid">
+                <!-- Project 1: Aroma Cafe -->
+                <div class="col-md-6 col-lg-4 portfolio-item-col" data-category="business" data-aos="fade-up">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box">
+                            <img src="assets/images/portfolio-aroma.jpg" alt="Aroma Cafe Preview" onerror="this.src='data:image/svg+xml;charset=UTF-8,%3Csvg%20viewBox%3D%220%200%20400%20250%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20style%3D%22background%3A%231E293B%3B%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%231E293B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20fill%3D%22%23E2E8F0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Poppins%22%20font-size%3D%2218%22%3EAroma%20Cafe%20(Add%20Img)%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                            <div class="portfolio-overlay">
+                                <h5 class="text-white">Aroma Cafe</h5>
+                                <p class="text-cyan small">Business Website</p>
+                                <div class="d-flex gap-2">
+                                    <a href="https://flowwebops.github.io/AromaCafe/" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                                    <a href="https://github.com/flowwebops/AromaCafe" target="_blank" class="btn btn-sm btn-light"><i class="fab fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h5>Aroma Cafe</h5>
+                            <p class="text-muted small mb-0">Premium responsive cafe website built with modern UI techniques.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Titan Fitness -->
+                <div class="col-md-6 col-lg-4 portfolio-item-col" data-category="business" data-aos="fade-up" data-aos-delay="50">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box">
+                            <img src="assets/images/portfolio-titan.jpg" alt="Titan Fitness Preview" onerror="this.src='data:image/svg+xml;charset=UTF-8,%3Csvg%20viewBox%3D%220%200%20400%20250%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20style%3D%22background%3A%230F172A%3B%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230F172A%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20fill%3D%22%23E2E8F0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Poppins%22%20font-size%3D%2218%22%3ETitan%20Fitness%20(Add%20Img)%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                            <div class="portfolio-overlay">
+                                <h5 class="text-white">Titan Fitness</h5>
+                                <p class="text-cyan small">Business Website</p>
+                                <div class="d-flex gap-2">
+                                    <a href="https://flowwebops.github.io/titan-fitness-website/" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                                    <a href="https://github.com/flowwebops/titan-fitness-website" target="_blank" class="btn btn-sm btn-light"><i class="fab fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h5>Titan Fitness</h5>
+                            <p class="text-muted small mb-0">High-converting gym platform with energetic aesthetic.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Elegant Spaces -->
+                <div class="col-md-6 col-lg-4 portfolio-item-col" data-category="portfolio" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box">
+                            <img src="assets/images/portfolio-elegant.jpg" alt="Elegant Spaces Preview" onerror="this.src='data:image/svg+xml;charset=UTF-8,%3Csvg%20viewBox%3D%220%200%20400%20250%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20style%3D%22background%3A%231E293B%3B%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%231E293B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20fill%3D%22%23E2E8F0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Poppins%22%20font-size%3D%2218%22%3EElegant%20Spaces%20(Add%20Img)%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                            <div class="portfolio-overlay">
+                                <h5 class="text-white">Elegant Spaces</h5>
+                                <p class="text-cyan small">Portfolio Showcase</p>
+                                <div class="d-flex gap-2">
+                                    <a href="https://flowwebops.github.io/elegant-spaces-studio/" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                                    <a href="https://github.com/flowwebops/elegant-spaces-studio" target="_blank" class="btn btn-sm btn-light"><i class="fab fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h5>Elegant Spaces Studio</h5>
+                            <p class="text-muted small mb-0">Luxury interior design portfolio emphasizing large imagery.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: VisionCraft Optics -->
+                <div class="col-md-6 col-lg-4 portfolio-item-col" data-category="business" data-aos="fade-up">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box">
+                            <img src="assets/images/portfolio-vision.jpg" alt="VisionCraft Optics Preview" onerror="this.src='data:image/svg+xml;charset=UTF-8,%3Csvg%20viewBox%3D%220%200%20400%20250%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20style%3D%22background%3A%230F172A%3B%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%230F172A%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20fill%3D%22%23E2E8F0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Poppins%22%20font-size%3D%2218%22%3EVisionCraft%20(Add%20Img)%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                            <div class="portfolio-overlay">
+                                <h5 class="text-white">VisionCraft Optics</h5>
+                                <p class="text-cyan small">Business Website</p>
+                                <div class="d-flex gap-2">
+                                    <a href="https://flowwebops.github.io/visioncraft-optics/" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                                    <a href="https://github.com/flowwebops/visioncraft-optics" target="_blank" class="btn btn-sm btn-light"><i class="fab fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h5>VisionCraft Optics</h5>
+                            <p class="text-muted small mb-0">Premium eyewear ecommerce and booking hub layout.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Sprout Kids App -->
+                <div class="col-md-6 col-lg-4 portfolio-item-col" data-category="webapp" data-aos="fade-up" data-aos-delay="50">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box">
+                            <img src="assets/images/portfolio-sprout.jpg" alt="Sprout Kids App Preview" onerror="this.src='data:image/svg+xml;charset=UTF-8,%3Csvg%20viewBox%3D%220%200%20400%20250%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20style%3D%22background%3A%231E293B%3B%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%231E293B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20fill%3D%22%23E2E8F0%22%20text-anchor%3D%22middle%22%20font-family%3D%22Poppins%22%20font-size%3D%2218%22%3ESprout%20App%20(Add%20Img)%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                            <div class="portfolio-overlay">
+                                <h5 class="text-white">Sprout Kids App</h5>
+                                <p class="text-cyan small">Web Application</p>
+                                <div class="d-flex gap-2">
+                                    <a href="https://sprout-kids-app.vercel.app" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                                    <a href="https://github.com/kingsingh0907/sprout-kids-app" target="_blank" class="btn btn-sm btn-light"><i class="fab fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h5>Sprout Learning App</h5>
+                            <p class="text-muted small mb-0">Interactive educational web application built with modern frameworks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT DETAIL MODALS -->
+    <!-- Modal 1 -->
+    <div class="modal fade" id="proj1Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Apex Business Portal</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <svg viewBox="0 0 400 250" width="100%" style="background:#1E293B; border-radius:8px;"><rect width="100%" height="100%" fill="#1E293B"/><text x="50%" y="50%" fill="#E2E8F0" text-anchor="middle" font-family="Poppins" font-size="18">Apex Mockup</text></svg>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Industry: <span class="text-muted fw-normal">Financial Consulting</span></h6>
+                            <h6>Technologies: <span class="text-muted fw-normal">HTML5, CSS3, Bootstrap 5, AOS</span></h6>
+                            <h6 class="mt-3">Key Features:</h6>
+                            <p class="text-muted small">Automatic intake forms, service categories collapse, responsive navigation with local store theme cache.</p>
+                            <h6>Business Impact:</h6>
+                            <p class="text-success small fw-bold"><i class="fas fa-chart-line"></i> +45% lead forms submitted in 60 days.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal fade" id="proj2Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Aura Artist Showcase</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <svg viewBox="0 0 400 250" width="100%" style="background:#0F172A; border-radius:8px;"><rect width="100%" height="100%" fill="#0F172A"/><text x="50%" y="50%" fill="#E2E8F0" text-anchor="middle" font-family="Poppins" font-size="18">Aura Mockup</text></svg>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Industry: <span class="text-muted fw-normal">Creative Photography</span></h6>
+                            <h6>Technologies: <span class="text-muted fw-normal">HTML5, CSS3, GSAP, CSS Grid</span></h6>
+                            <h6 class="mt-3">Key Features:</h6>
+                            <p class="text-muted small">Scroll-based image parallax, filterable photo grids, high-performance static rendering.</p>
+                            <h6>Business Impact:</h6>
+                            <p class="text-success small fw-bold"><i class="fas fa-chart-line"></i> Smooth transitions resulting in 3x longer user session times.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal fade" id="proj3Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Zenith Product Launch</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <svg viewBox="0 0 400 250" width="100%" style="background:#1E293B; border-radius:8px;"><rect width="100%" height="100%" fill="#1E293B"/><text x="50%" y="50%" fill="#E2E8F0" text-anchor="middle" font-family="Poppins" font-size="18">Zenith Mockup</text></svg>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Industry: <span class="text-muted fw-normal">SaaS Startup</span></h6>
+                            <h6>Technologies: <span class="text-muted fw-normal">React, TailwindCSS, Vite</span></h6>
+                            <h6 class="mt-3">Key Features:</h6>
+                            <p class="text-muted small">Optimized CTA paths, price tables with monthly/annual toggle, floating tech tags.</p>
+                            <h6>Business Impact:</h6>
+                            <p class="text-success small fw-bold"><i class="fas fa-chart-line"></i> Reached 22% trial conversion ratios on cold ad campaigns.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div class="modal fade" id="proj4Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Velo Metrics Tracker</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <svg viewBox="0 0 400 250" width="100%" style="background:#0F172A; border-radius:8px;"><rect width="100%" height="100%" fill="#0F172A"/><text x="50%" y="50%" fill="#E2E8F0" text-anchor="middle" font-family="Poppins" font-size="18">Velo Mockup</text></svg>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Industry: <span class="text-muted fw-normal">Retail Operations</span></h6>
+                            <h6>Technologies: <span class="text-muted fw-normal">React, Express.js, MongoDB, Chart.js</span></h6>
+                            <h6 class="mt-3">Key Features:</h6>
+                            <p class="text-muted small">Analytical graphs, custom filters for inventory categories, password-protected admin login card.</p>
+                            <h6>Business Impact:</h6>
+                            <p class="text-success small fw-bold"><i class="fas fa-chart-line"></i> Query times reduced by 60% compared to legacy spreadsheets.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5 -->
+    <div class="modal fade" id="proj5Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Zapbot Lead Automator</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <svg viewBox="0 0 400 250" width="100%" style="background:#1E293B; border-radius:8px;"><rect width="100%" height="100%" fill="#1E293B"/><text x="50%" y="50%" fill="#E2E8F0" text-anchor="middle" font-family="Poppins" font-size="18">Zapbot Mockup</text></svg>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Industry: <span class="text-muted fw-normal">Real Estate Sales</span></h6>
+                            <h6>Technologies: <span class="text-muted fw-normal">Twilio WhatsApp API, Node.js, Google Sheets API</span></h6>
+                            <h6 class="mt-3">Key Features:</h6>
+                            <p class="text-muted small">Webhook listener capturing chat responses, data parser logging names and emails instantly.</p>
+                            <h6>Business Impact:</h6>
+                            <p class="text-success small fw-bold"><i class="fas fa-chart-line"></i> Cut agent admin times by 14 hours every single week.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CALL TO ACTION -->
+    <section class="section-padding bg-dark text-white text-center">
+        <div class="container py-4">
+            <h2 class="display-5 fw-bold mb-3">Want Your Custom Project Listed Here?</h2>
+            <p class="lead text-muted mx-auto mb-4" style="max-width: 600px;">
+                Let's discuss your design preferences, budget constraints, and technical goals.
+            </p>
+            <a href="contact.html" class="btn-premium">Start a Project Consultation</a>
+        </div>
+    </section>
+
+    <!-- FLOATING ACTIONS -->
+    <a href="https://wa.me/916005130089" target="_blank" class="whatsapp-float" aria-label="WhatsApp Us">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <a class="footer-logo" href="index.html">
+                        <img src="assets/images/logo.png" alt="FlowWebOps Logo" style="height: 70px; max-width: 250px; object-fit: contain;">
+                    </a>
+                    <p class="small text-muted">
+                        A premium technology studio helping startups, agencies, and businesses build powerful digital systems, custom applications, and optimized automations.
+                    </p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="https://www.instagram.com/flowweb.ops?igsh=MXFnZ3NjeGs2ZjI1Nw==" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://github.com/flowwebops" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-2">
+                    <h6 class="text-white mb-3">Quick Links</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-2">
+                    <h6 class="text-white mb-3">Other Pages</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="blog.html">Blog Articles</a></li>
+                        <li><a href="faq.html">FAQ System</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-lg-4">
+                    <h6 class="text-white mb-3">Subscribe to Newsletter</h6>
+                    <p class="small text-muted">Get quarterly tech strategies and automation insights straight to your inbox.</p>
+                    <form id="newsletterForm" class="d-flex gap-2">
+                        <input type="email" class="form-control form-control-sm" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-primary btn-sm rounded-pill px-3">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-top border-secondary pt-3 text-center small text-muted">
+                &copy; 2026 FlowWebOps. All Rights Reserved. Built with Premium Aesthetics.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
+
